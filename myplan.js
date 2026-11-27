@@ -12,9 +12,9 @@
 //   settings: valgfritt, f.eks. { kcalTarget: 2000, proteinTarget: 170, rowStartDate: '2026-11-09' }
 // ---------------------------------------------------------------------------
 export const PLAN_UPDATE = {
-  revision: 7,
-  date: '2026-11-21',
-  note: 'Uke 3: første harde roøkt onsdag – 3 × 6 min på puls 160–167. Nye vekter på økt B: brystpress 65, nedtrekk 55, sittende roing 55, flyes 25 og curl 14 kg.',
+  revision: 8,
+  date: '2026-11-27',
+  note: 'Vektene på økt A og B er oppdatert til det du faktisk løfter nå. Uke 4: 3 × 30 min rolig.',
   parts: ['plan'],
   settings: {},
 };
@@ -26,32 +26,32 @@ export const MY_PLAN = {
     {
       id: 'a', name: 'Økt A – bryst, skuldre, triceps',
       exercises: [
-        { name: 'Benkpress med stang', sets: 3, reps: '6-10', note: '65 kg i alle sett. Ved 3 × 10 → 67,5 kg. Pause 1,5–2 min. Føttene flatt, uten stor svai.' },
-        { name: 'Skrå manualpress', sets: 3, reps: '8-12', note: '24 kg i alle sett. Ved 3 × 12 → 26 kg. Pause 1,5–2 min.' },
-        { name: 'Skulderpress med manualer', sets: 3, reps: '8-12', note: '14 kg i alle sett. Ved 3 × 12 → 16 kg. Sittende med ryggstøtte.' },
-        { name: 'Sidehev med manualer', sets: 3, reps: '12-15', note: '6 kg i alle sett. Ved 3 × 15 → neste manual.' },
-        { name: 'Triceps pushdown i kabel', sets: 3, reps: '10-15', note: '32,5 kg i alle sett, V-stang. Ved 3 × 15 → 35 kg.' },
+        { name: 'Benkpress med stang', sets: 3, reps: '6-10', note: '67,5 kg i alle sett. Ved 3 × 10 → 70 kg. Pause 1,5–2 min. Føttene flatt, uten stor svai.' },
+        { name: 'Skrå manualpress', sets: 3, reps: '8-12', note: '26 kg i alle sett. Ved 3 × 12 → 28 kg. Pause 1,5–2 min.' },
+        { name: 'Skulderpress med manualer', sets: 3, reps: '8-12', note: '18 kg i alle sett. Ved 3 × 12 → 20 kg. Sittende med ryggstøtte.' },
+        { name: 'Sidehev med manualer', sets: 3, reps: '12-15', note: 'Neste manual over 6 kg (7–8 kg) i alle sett. Ved 3 × 15 → neste manual.' },
+        { name: 'Triceps pushdown i kabel', sets: 3, reps: '10-15', note: '35 kg i alle sett, V-stang. Ved 3 × 15 → 37,5 kg.' },
       ],
     },
     {
       id: 'b', name: 'Økt B – bryst, rygg, biceps',
       exercises: [
-        { name: 'Brystpress i maskin', sets: 3, reps: '8-12', note: '65 kg i alle sett. Ved 3 × 12 → 70 kg. Pause 1,5–2 min.' },
-        { name: 'Nedtrekk, bredt grep', sets: 3, reps: '8-12', note: '55 kg i alle sett. Ved 3 × 12 → 60 kg. Pause 1,5–2 min.' },
-        { name: 'Sittende roing med brystpute', sets: 3, reps: '10-12', note: '55 kg i alle sett. Ved 3 × 12 → 60 kg.' },
-        { name: 'Flyes i kabel eller pec deck', sets: 3, reps: '12-15', note: '25 kg i alle sett. Ved 3 × 15 → neste vekt.' },
+        { name: 'Brystpress i maskin', sets: 3, reps: '8-12', note: '70 kg i alle sett. Ved 3 × 12 → 75 kg. Pause 1,5–2 min.' },
+        { name: 'Nedtrekk, bredt grep', sets: 3, reps: '8-12', note: '60 kg i alle sett. Ved 3 × 12 → 65 kg. Pause 1,5–2 min.' },
+        { name: 'Sittende roing med brystpute', sets: 3, reps: '10-12', note: '60 kg i alle sett. Ved 3 × 12 → 65 kg.' },
+        { name: 'Flyes i kabel eller pec deck', sets: 3, reps: '12-15', note: '30 kg i alle sett. Ved 3 × 15 → neste vekt.' },
         { name: 'Bicepscurl med manualer', sets: 3, reps: '10-12', note: '14 kg i alle sett. Ved 3 × 12 → 16 kg.' },
       ],
     },
     {
       id: 'c', name: 'Økt C – helkropp (når det bare blir én økt)',
       exercises: [
-        { name: 'Benkpress med stang', sets: 3, reps: '6-10', note: '65 kg i alle sett. Pause 1,5–2 min.' },
-        { name: 'Skrå manualpress', sets: 3, reps: '8-12', note: '24 kg i alle sett.' },
-        { name: 'Nedtrekk, bredt grep', sets: 3, reps: '8-12', note: '55 kg i alle sett.' },
-        { name: 'Skulderpress med manualer', sets: 3, reps: '8-12', note: '14 kg. Sittende med ryggstøtte.' },
+        { name: 'Benkpress med stang', sets: 3, reps: '6-10', note: '67,5 kg i alle sett. Pause 1,5–2 min.' },
+        { name: 'Skrå manualpress', sets: 3, reps: '8-12', note: '26 kg i alle sett.' },
+        { name: 'Nedtrekk, bredt grep', sets: 3, reps: '8-12', note: '60 kg i alle sett.' },
+        { name: 'Skulderpress med manualer', sets: 3, reps: '8-12', note: '18 kg. Sittende med ryggstøtte.' },
         { name: 'Bicepscurl med manualer', sets: 3, reps: '10-12', note: '14 kg. Supersett med pushdown, uten pause.' },
-        { name: 'Triceps pushdown i kabel', sets: 3, reps: '10-15', note: '32,5 kg. Supersett med curl, 3 runder.' },
+        { name: 'Triceps pushdown i kabel', sets: 3, reps: '10-15', note: '35 kg. Supersett med curl, 3 runder.' },
       ],
     },
   ],
