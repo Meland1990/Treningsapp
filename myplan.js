@@ -12,10 +12,10 @@
 //   settings: valgfritt, f.eks. { kcalTarget: 2000, proteinTarget: 170, rowStartDate: '2026-11-09' }
 // ---------------------------------------------------------------------------
 export const PLAN_UPDATE = {
-  revision: 8,
+  revision: 9,
   date: '2026-11-27',
-  note: 'Vektene på økt A og B er oppdatert til det du faktisk løfter nå. Uke 4: 3 × 30 min rolig.',
-  parts: ['plan'],
+  note: 'Tre matregler: 2 proteinrundstykker om dagen (til lunsj), maks én proteinshake (erstatter mellommåltidet), og ett beger yoghurt til kvelds. Fra uke 5 (7. des.) kommer en helt lett roøkt på torsdager.',
+  parts: ['plan', 'mealPlan'],
   settings: {},
 };
 
@@ -57,23 +57,23 @@ export const MY_PLAN = {
   ],
   // Fast ukeplan. Verdier: id for styrkeøkt ('a', 'b', 'c'), 'row' (roing hjemme) eller 'rest'.
   schedule: {
-    Mandag: 'row', Tirsdag: 'a', Onsdag: 'row', Torsdag: 'rest', Fredag: 'b', Lørdag: 'row', Søndag: 'rest',
+    Mandag: 'row', Tirsdag: 'a', Onsdag: 'row', Torsdag: 'row', Fredag: 'b', Lørdag: 'row', Søndag: 'rest',
   },
-  rowing: 'Tre roøkter hjemme (man, ons, lør). Rolig = 2:35–2:40/500 (første 5 min 2:38–2:40), 18–22 tak/min, damper 3–5. Pulsen under 165 og skal flate ut etter oppvarmingen; passerer den 163, slakk 3 sek på splitten med en gang. Ingen spurt på slutten – avslutt heller med 3 × 10 harde tak etter at klokka har stoppet. Maks én hard økt i uka, tidligst fra uke 3 hvis alle økter er gjennomført uten ryggplager.',
+  rowing: 'Tre roøkter hjemme (man, ons, lør), fra uke 5 også en helt lett torsdagsøkt (30 min, puls under 145). Rolig = 2:35–2:40/500 (første 5 min 2:38–2:40), 18–22 tak/min, damper 3–5. Pulsen under 165 og skal flate ut etter oppvarmingen; passerer den 163, slakk 3 sek på splitten med en gang. Ingen spurt på slutten – avslutt heller med 3 × 10 harde tak etter at klokka har stoppet. Maks én hard økt i uka, tidligst fra uke 3 hvis alle økter er gjennomført uten ryggplager.',
   // 12 uker i tre faser. Startdato settes under Innstillinger.
   rowProgram: [
-    { phase: 'Grunnform', sessions: { Mandag: '15 min rolig', Onsdag: '15 min rolig', Lørdag: '15 min rolig' } },
-    { phase: 'Grunnform', sessions: { Mandag: '20 min rolig', Onsdag: '20 min rolig', Lørdag: '20 min rolig' } },
-    { phase: 'Grunnform + første harde', sessions: { Mandag: '25 min rolig', Onsdag: '10 min rolig, 3 × 6 min på puls 160–167, 2 min rolig mellom, 5 min rolig', Lørdag: '25 min rolig' } },
-    { phase: 'Grunnform', sessions: { Mandag: '30 min rolig', Onsdag: '30 min rolig', Lørdag: '30 min rolig' } },
-    { phase: 'Fart', sessions: { Mandag: '30 min rolig', Onsdag: '4 × 4 min på 2:15–2:20, 2 min rolig mellom', Lørdag: '30 min rolig' } },
-    { phase: 'Fart', sessions: { Mandag: '35 min rolig', Onsdag: '5 × 4 min på 2:15–2:20, 2 min mellom', Lørdag: '35 min rolig' } },
-    { phase: 'Fart', sessions: { Mandag: '35 min rolig', Onsdag: '4 × 5 min på 2:15–2:20, 2 min mellom', Lørdag: '35 min rolig' } },
-    { phase: 'Lett uke + test', sessions: { Mandag: '30 min rolig', Onsdag: '2000 m test', Lørdag: '30 min rolig' } },
-    { phase: 'Mer fart', sessions: { Mandag: '40 min rolig', Onsdag: '6 × 500 m, 1:30 pause', Lørdag: '40 min rolig' } },
-    { phase: 'Mer fart', sessions: { Mandag: '40 min rolig', Onsdag: '3 × 8 min på 2:15, 2 min mellom', Lørdag: '40 min rolig' } },
-    { phase: 'Mer fart', sessions: { Mandag: '45 min rolig', Onsdag: '8 × 500 m, 1:30 pause', Lørdag: '45 min rolig' } },
-    { phase: 'Lett uke + test', sessions: { Mandag: '30 min rolig', Onsdag: '2000 m test', Lørdag: '30 min rolig + ny Tanita-måling' } },
+    { phase: 'Grunnform', sessions: { Mandag: '15 min rolig', Onsdag: '15 min rolig', Torsdag: 'Ingen økt denne uka – lett torsdagsøkt starter uke 5', Lørdag: '15 min rolig' } },
+    { phase: 'Grunnform', sessions: { Mandag: '20 min rolig', Onsdag: '20 min rolig', Torsdag: 'Ingen økt denne uka – lett torsdagsøkt starter uke 5', Lørdag: '20 min rolig' } },
+    { phase: 'Grunnform + første harde', sessions: { Mandag: '25 min rolig', Onsdag: '10 min rolig, 3 × 6 min på puls 160–167, 2 min rolig mellom, 5 min rolig', Torsdag: 'Ingen økt denne uka – lett torsdagsøkt starter uke 5', Lørdag: '25 min rolig' } },
+    { phase: 'Grunnform', sessions: { Mandag: '30 min rolig', Onsdag: '30 min rolig', Torsdag: 'Ingen økt denne uka – lett torsdagsøkt starter uke 5', Lørdag: '30 min rolig' } },
+    { phase: 'Fart', sessions: { Mandag: '30 min rolig', Onsdag: '4 × 4 min på 2:15–2:20, 2 min rolig mellom', Torsdag: '30 min helt rolig, puls under 145, ca. 2:40–2:45', Lørdag: '30 min rolig' } },
+    { phase: 'Fart', sessions: { Mandag: '35 min rolig', Onsdag: '5 × 4 min på 2:15–2:20, 2 min mellom', Torsdag: '30 min helt rolig, puls under 145, ca. 2:40–2:45', Lørdag: '35 min rolig' } },
+    { phase: 'Fart', sessions: { Mandag: '35 min rolig', Onsdag: '4 × 5 min på 2:15–2:20, 2 min mellom', Torsdag: '30 min helt rolig, puls under 145, ca. 2:40–2:45', Lørdag: '35 min rolig' } },
+    { phase: 'Lett uke + test', sessions: { Mandag: '30 min rolig', Onsdag: '2000 m test', Torsdag: '30 min helt rolig, puls under 145 (lett uke – kan droppes)', Lørdag: '30 min rolig' } },
+    { phase: 'Mer fart', sessions: { Mandag: '40 min rolig', Onsdag: '6 × 500 m, 1:30 pause', Torsdag: '30 min helt rolig, puls under 145, ca. 2:40–2:45', Lørdag: '40 min rolig' } },
+    { phase: 'Mer fart', sessions: { Mandag: '40 min rolig', Onsdag: '3 × 8 min på 2:15, 2 min mellom', Torsdag: '30 min helt rolig, puls under 145, ca. 2:40–2:45', Lørdag: '40 min rolig' } },
+    { phase: 'Mer fart', sessions: { Mandag: '45 min rolig', Onsdag: '8 × 500 m, 1:30 pause', Torsdag: '30 min helt rolig, puls under 145, ca. 2:40–2:45', Lørdag: '45 min rolig' } },
+    { phase: 'Lett uke + test', sessions: { Mandag: '30 min rolig', Onsdag: '2000 m test', Torsdag: '30 min helt rolig, puls under 145 (lett uke – kan droppes)', Lørdag: '30 min rolig + ny Tanita-måling' } },
   ],
   rules: [
     {
@@ -91,6 +91,7 @@ export const MY_PLAN = {
         'Smerte som øker under økta, eller er verre dagen etter: kort ned neste økt. Kommer det igjen, spør lege eller fysio.',
         'Bommer du på en økt, hopper du over den. Ikke ta den igjen dagen etter, og ikke doble neste.',
         'Unngå to roøkter på rad de første fire ukene.',
+        'Torsdag fra uke 5: 30 min helt rolig, puls under 145, ca. 2:40–2:45. Den roligste økta i uka – ingen 20-sekundere. Den ryker først: kjenner du rygg, fingre eller ankler, eller er sliten etter onsdagen, dropper du den.',
         'Daglig vane: 10 armhevinger hver morgen.',
       ],
     },
@@ -118,6 +119,9 @@ export const MY_PLAN = {
         'Halve tallerkenen grønnsaker til middag. Frosne blandinger er like bra.',
         'Magert pålegg i hverdagen. Brunost og smør legger fort til 150–200 kcal per måltid.',
         'Yoghurt og skyr med minst 8 g protein per 100 g, søtet med søtstoff.',
+        'Proteinrundstykker: 2 om dagen, til lunsj – ikke som kvelds eller mellommåltid.',
+        'Proteinshake: maks én om dagen, og den erstatter mellommåltidet – ikke i tillegg.',
+        'Kveldsmat: ett beger yoghurt. Sulten? Ta et egg i tillegg, ikke et rundstykke.',
       ],
     },
     {
@@ -152,9 +156,9 @@ export const MY_START_BODY = {
 };
 
 const BREAKFAST = { meal: 'Frokost', desc: '300 g skyr/YT proteinyoghurt vanilje + 40 g havregryn + en neve frosne bær', kcal: 430, protein: 33 };
-const LUNCH = { meal: 'Lunsj', desc: '2 proteinrundstykker med kyllingpålegg/kokt skinke (ca. 100 g) + 1 kokt egg + agurk/paprika', kcal: 490, protein: 44 };
-const SNACK = { meal: 'Mellommåltid', desc: 'Proteinyoghurt eller -pudding (ca. 20 g protein) + 1 frukt', kcal: 250, protein: 20 };
-const EVENING = { meal: 'Kveldsmat', desc: '1 beger YT proteinyoghurt vanilje, eller 2 kokte egg', kcal: 180, protein: 18 };
+const LUNCH = { meal: 'Lunsj', desc: '2 proteinrundstykker (dagens eneste) med kyllingpålegg/kokt skinke (ca. 100 g) + 1 kokt egg + agurk/paprika', kcal: 520, protein: 48 };
+const SNACK = { meal: 'Mellommåltid', desc: 'Proteinyoghurt/-pudding + 1 frukt, ELLER 1 YT proteinshake (ikke begge)', kcal: 250, protein: 20 };
+const EVENING = { meal: 'Kveldsmat', desc: '1 beger YT proteinyoghurt vanilje (sulten: + 1 egg, ikke rundstykke)', kcal: 180, protein: 18 };
 const DINNERS = {
   Mandag: { desc: 'Kyllingwok med frosne wokgrønnsaker og ris – 200 g kylling, 1 dl ris (ukokt)', kcal: 700, protein: 50 },
   Tirsdag: { desc: 'Laks i ovn, poteter, frossen brokkoli – 150–180 g laks, 3 små poteter', kcal: 700, protein: 50 },
