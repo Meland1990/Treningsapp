@@ -12,9 +12,9 @@
 //   settings: valgfritt, f.eks. { kcalTarget: 2000, proteinTarget: 170, rowStartDate: '2026-11-09' }
 // ---------------------------------------------------------------------------
 export const PLAN_UPDATE = {
-  revision: 9,
-  date: '2026-11-27',
-  note: 'Tre matregler: 2 proteinrundstykker om dagen (til lunsj), maks én proteinshake (erstatter mellommåltidet), og ett beger yoghurt til kvelds. Fra uke 5 (7. des.) kommer en helt lett roøkt på torsdager.',
+  revision: 10,
+  date: '2026-11-28',
+  note: 'Mengdene er presisert: 300 g YT/skyr til første måltid, 200 g YT til mellommåltid og kvelds (ca. halv stor boks).',
   parts: ['plan', 'mealPlan'],
   settings: {},
 };
@@ -121,7 +121,7 @@ export const MY_PLAN = {
         'Yoghurt og skyr med minst 8 g protein per 100 g, søtet med søtstoff.',
         'Proteinrundstykker: 2 om dagen, til lunsj – ikke som kvelds eller mellommåltid.',
         'Proteinshake: maks én om dagen, og den erstatter mellommåltidet – ikke i tillegg.',
-        'Kveldsmat: ett beger yoghurt. Sulten? Ta et egg i tillegg, ikke et rundstykke.',
+        'Kveldsmat: 200 g YT proteinyoghurt (ca. halv stor boks på 430 g). Sulten? Ta et egg i tillegg, ikke et rundstykke.',
       ],
     },
     {
@@ -157,8 +157,8 @@ export const MY_START_BODY = {
 
 const BREAKFAST = { meal: 'Frokost', desc: '300 g skyr/YT proteinyoghurt vanilje + 40 g havregryn + en neve frosne bær', kcal: 430, protein: 33 };
 const LUNCH = { meal: 'Lunsj', desc: '2 proteinrundstykker (dagens eneste) med kyllingpålegg/kokt skinke (ca. 100 g) + 1 kokt egg + agurk/paprika', kcal: 520, protein: 48 };
-const SNACK = { meal: 'Mellommåltid', desc: 'Proteinyoghurt/-pudding + 1 frukt, ELLER 1 YT proteinshake (ikke begge)', kcal: 250, protein: 20 };
-const EVENING = { meal: 'Kveldsmat', desc: '1 beger YT proteinyoghurt vanilje (sulten: + 1 egg, ikke rundstykke)', kcal: 180, protein: 18 };
+const SNACK = { meal: 'Mellommåltid', desc: '200 g YT proteinyoghurt + 1 frukt, ELLER 1 YT proteinshake (ikke begge)', kcal: 250, protein: 20 };
+const EVENING = { meal: 'Kveldsmat', desc: '200 g YT proteinyoghurt vanilje – ca. halv stor boks (sulten: + 1 egg, ikke rundstykke)', kcal: 180, protein: 18 };
 const DINNERS = {
   Mandag: { desc: 'Kyllingwok med frosne wokgrønnsaker og ris – 200 g kylling, 1 dl ris (ukokt)', kcal: 700, protein: 50 },
   Tirsdag: { desc: 'Laks i ovn, poteter, frossen brokkoli – 150–180 g laks, 3 små poteter', kcal: 700, protein: 50 },
