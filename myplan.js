@@ -12,10 +12,10 @@
 //   settings: valgfritt, f.eks. { kcalTarget: 2000, proteinTarget: 170, rowStartDate: '2026-11-09' }
 // ---------------------------------------------------------------------------
 export const PLAN_UPDATE = {
-  revision: 10,
+  revision: 11,
   date: '2026-11-28',
-  note: 'Mengdene er presisert: 300 g YT/skyr til første måltid, 200 g YT til mellommåltid og kvelds (ca. halv stor boks).',
-  parts: ['plan', 'mealPlan'],
+  note: 'Intervallene i uke 5, 6, 7 og 10 har fått tempo tilpasset deg (ca. 2:25–2:30). Pulsen 160–167 styrer: går den over, slakker du på tempoet.',
+  parts: ['plan'],
   settings: {},
 };
 
@@ -66,12 +66,12 @@ export const MY_PLAN = {
     { phase: 'Grunnform', sessions: { Mandag: '20 min rolig', Onsdag: '20 min rolig', Torsdag: 'Ingen økt denne uka – lett torsdagsøkt starter uke 5', Lørdag: '20 min rolig' } },
     { phase: 'Grunnform + første harde', sessions: { Mandag: '25 min rolig', Onsdag: '10 min rolig, 3 × 6 min på puls 160–167, 2 min rolig mellom, 5 min rolig', Torsdag: 'Ingen økt denne uka – lett torsdagsøkt starter uke 5', Lørdag: '25 min rolig' } },
     { phase: 'Grunnform', sessions: { Mandag: '30 min rolig', Onsdag: '30 min rolig', Torsdag: 'Ingen økt denne uka – lett torsdagsøkt starter uke 5', Lørdag: '30 min rolig' } },
-    { phase: 'Fart', sessions: { Mandag: '30 min rolig', Onsdag: '4 × 4 min på 2:15–2:20, 2 min rolig mellom', Torsdag: '30 min helt rolig, puls under 145, ca. 2:40–2:45', Lørdag: '30 min rolig' } },
-    { phase: 'Fart', sessions: { Mandag: '35 min rolig', Onsdag: '5 × 4 min på 2:15–2:20, 2 min mellom', Torsdag: '30 min helt rolig, puls under 145, ca. 2:40–2:45', Lørdag: '35 min rolig' } },
-    { phase: 'Fart', sessions: { Mandag: '35 min rolig', Onsdag: '4 × 5 min på 2:15–2:20, 2 min mellom', Torsdag: '30 min helt rolig, puls under 145, ca. 2:40–2:45', Lørdag: '35 min rolig' } },
+    { phase: 'Fart', sessions: { Mandag: '30 min rolig', Onsdag: '4 × 4 min på ca. 2:27–2:30, 2 min rolig mellom (puls 160–167 – pulsen styrer, ikke tempoet)', Torsdag: '30 min helt rolig, puls under 145, ca. 2:40–2:45', Lørdag: '30 min rolig' } },
+    { phase: 'Fart', sessions: { Mandag: '35 min rolig', Onsdag: '5 × 4 min på ca. 2:26–2:29, 2 min rolig mellom (puls 160–167 – pulsen styrer, ikke tempoet)', Torsdag: '30 min helt rolig, puls under 145, ca. 2:40–2:45', Lørdag: '35 min rolig' } },
+    { phase: 'Fart', sessions: { Mandag: '35 min rolig', Onsdag: '4 × 5 min på ca. 2:25–2:28, 2 min rolig mellom (puls 160–167 – pulsen styrer, ikke tempoet)', Torsdag: '30 min helt rolig, puls under 145, ca. 2:40–2:45', Lørdag: '35 min rolig' } },
     { phase: 'Lett uke + test', sessions: { Mandag: '30 min rolig', Onsdag: '2000 m test', Torsdag: '30 min helt rolig, puls under 145 (lett uke – kan droppes)', Lørdag: '30 min rolig' } },
     { phase: 'Mer fart', sessions: { Mandag: '40 min rolig', Onsdag: '6 × 500 m, 1:30 pause', Torsdag: '30 min helt rolig, puls under 145, ca. 2:40–2:45', Lørdag: '40 min rolig' } },
-    { phase: 'Mer fart', sessions: { Mandag: '40 min rolig', Onsdag: '3 × 8 min på 2:15, 2 min mellom', Torsdag: '30 min helt rolig, puls under 145, ca. 2:40–2:45', Lørdag: '40 min rolig' } },
+    { phase: 'Mer fart', sessions: { Mandag: '40 min rolig', Onsdag: '3 × 8 min på ca. 2:26–2:29, 2 min rolig mellom (puls 160–167 – pulsen styrer, ikke tempoet)', Torsdag: '30 min helt rolig, puls under 145, ca. 2:40–2:45', Lørdag: '40 min rolig' } },
     { phase: 'Mer fart', sessions: { Mandag: '45 min rolig', Onsdag: '8 × 500 m, 1:30 pause', Torsdag: '30 min helt rolig, puls under 145, ca. 2:40–2:45', Lørdag: '45 min rolig' } },
     { phase: 'Lett uke + test', sessions: { Mandag: '30 min rolig', Onsdag: '2000 m test', Torsdag: '30 min helt rolig, puls under 145 (lett uke – kan droppes)', Lørdag: '30 min rolig + ny Tanita-måling' } },
   ],
