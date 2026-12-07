@@ -12,9 +12,9 @@
 //   settings: valgfritt, f.eks. { kcalTarget: 2000, proteinTarget: 170, rowStartDate: '2026-11-09' }
 // ---------------------------------------------------------------------------
 export const PLAN_UPDATE = {
-  revision: 11,
-  date: '2026-11-28',
-  note: 'Intervallene i uke 5, 6, 7 og 10 har fått tempo tilpasset deg (ca. 2:25–2:30). Pulsen 160–167 styrer: går den over, slakker du på tempoet.',
+  revision: 12,
+  date: '2026-12-07',
+  note: 'Enkel plan fram til jul: rolig roing mandag og lørdag, intervaller og torsdagsøkt er valgfrie, og minst én styrkeøkt C i uka når det passer. Daglige armhevinger er fjernet. Fra 28. desember tilbake til vanlig plan.',
   parts: ['plan'],
   settings: {},
 };
@@ -57,7 +57,7 @@ export const MY_PLAN = {
   ],
   // Fast ukeplan. Verdier: id for styrkeøkt ('a', 'b', 'c'), 'row' (roing hjemme) eller 'rest'.
   schedule: {
-    Mandag: 'row', Tirsdag: 'a', Onsdag: 'row', Torsdag: 'row', Fredag: 'b', Lørdag: 'row', Søndag: 'rest',
+    Mandag: 'row', Tirsdag: 'c', Onsdag: 'row', Torsdag: 'row', Fredag: 'rest', Lørdag: 'row', Søndag: 'rest',
   },
   rowing: 'Tre roøkter hjemme (man, ons, lør), fra uke 5 også en helt lett torsdagsøkt (30 min, puls under 145). Rolig = 2:35–2:40/500 (første 5 min 2:38–2:40), 18–22 tak/min, damper 3–5. Pulsen under 165 og skal flate ut etter oppvarmingen; passerer den 163, slakk 3 sek på splitten med en gang. Ingen spurt på slutten – avslutt heller med 3 × 10 harde tak etter at klokka har stoppet. Maks én hard økt i uka, tidligst fra uke 3 hvis alle økter er gjennomført uten ryggplager.',
   // 12 uker i tre faser. Startdato settes under Innstillinger.
@@ -66,9 +66,9 @@ export const MY_PLAN = {
     { phase: 'Grunnform', sessions: { Mandag: '20 min rolig', Onsdag: '20 min rolig', Torsdag: 'Ingen økt denne uka – lett torsdagsøkt starter uke 5', Lørdag: '20 min rolig' } },
     { phase: 'Grunnform + første harde', sessions: { Mandag: '25 min rolig', Onsdag: '10 min rolig, 3 × 6 min på puls 160–167, 2 min rolig mellom, 5 min rolig', Torsdag: 'Ingen økt denne uka – lett torsdagsøkt starter uke 5', Lørdag: '25 min rolig' } },
     { phase: 'Grunnform', sessions: { Mandag: '30 min rolig', Onsdag: '30 min rolig', Torsdag: 'Ingen økt denne uka – lett torsdagsøkt starter uke 5', Lørdag: '30 min rolig' } },
-    { phase: 'Fart', sessions: { Mandag: '30 min rolig', Onsdag: '4 × 4 min på ca. 2:27–2:30, 2 min rolig mellom (puls 160–167 – pulsen styrer, ikke tempoet)', Torsdag: '30 min helt rolig, puls under 145, ca. 2:40–2:45', Lørdag: '30 min rolig' } },
-    { phase: 'Fart', sessions: { Mandag: '35 min rolig', Onsdag: '5 × 4 min på ca. 2:26–2:29, 2 min rolig mellom (puls 160–167 – pulsen styrer, ikke tempoet)', Torsdag: '30 min helt rolig, puls under 145, ca. 2:40–2:45', Lørdag: '35 min rolig' } },
-    { phase: 'Fart', sessions: { Mandag: '35 min rolig', Onsdag: '4 × 5 min på ca. 2:25–2:28, 2 min rolig mellom (puls 160–167 – pulsen styrer, ikke tempoet)', Torsdag: '30 min helt rolig, puls under 145, ca. 2:40–2:45', Lørdag: '35 min rolig' } },
+    { phase: 'Fram til jul (enkel)', sessions: { Mandag: '30 min rolig', Onsdag: '4 × 4 min på ca. 2:27–2:30, 2 min rolig mellom (puls 160–167 – pulsen styrer, ikke tempoet) – VALGFRI: sliten eller dårlig søvn → 30 min rolig i stedet', Torsdag: 'Valgfri: 30 min helt lett, puls under 145', Lørdag: '30 min rolig' } },
+    { phase: 'Fram til jul (enkel)', sessions: { Mandag: '30 min rolig', Onsdag: '5 × 4 min på ca. 2:26–2:29, 2 min rolig mellom (puls 160–167 – pulsen styrer, ikke tempoet) – VALGFRI: sliten eller dårlig søvn → 30 min rolig i stedet', Torsdag: 'Valgfri: 30 min helt lett, puls under 145', Lørdag: '30 min rolig' } },
+    { phase: 'Fram til jul (enkel)', sessions: { Mandag: '30 min rolig', Onsdag: '4 × 5 min på ca. 2:25–2:28, 2 min rolig mellom (puls 160–167 – pulsen styrer, ikke tempoet) – VALGFRI: sliten eller dårlig søvn → 30 min rolig i stedet', Torsdag: 'Valgfri: 30 min helt lett, puls under 145', Lørdag: '30 min rolig' } },
     { phase: 'Lett uke + test', sessions: { Mandag: '30 min rolig', Onsdag: '2000 m test', Torsdag: '30 min helt rolig, puls under 145 (lett uke – kan droppes)', Lørdag: '30 min rolig' } },
     { phase: 'Mer fart', sessions: { Mandag: '40 min rolig', Onsdag: '6 × 500 m, 1:30 pause', Torsdag: '30 min helt rolig, puls under 145, ca. 2:40–2:45', Lørdag: '40 min rolig' } },
     { phase: 'Mer fart', sessions: { Mandag: '40 min rolig', Onsdag: '3 × 8 min på ca. 2:26–2:29, 2 min rolig mellom (puls 160–167 – pulsen styrer, ikke tempoet)', Torsdag: '30 min helt rolig, puls under 145, ca. 2:40–2:45', Lørdag: '40 min rolig' } },
@@ -78,7 +78,7 @@ export const MY_PLAN = {
   rules: [
     {
       title: 'Spillereglene',
-      intro: 'Du starter gjerne for hardt og går tom etter noen uker. Disse reglene er laget for å stoppe akkurat det.',
+      intro: 'Fram til jul (uke 5–7): enkel variant. Mandag og lørdag rolig roing er kjernen. Onsdagsintervallene og torsdagsøkta er valgfrie. Styrke: minst én økt C i uka, når det passer. Kommer du deg ikke på senteret: 4 sett armhevinger hjemme to ganger i uka. Fra uke 8 (28. des.) går vi tilbake til økt A og B. Du starter gjerne for hardt og går tom etter noen uker – reglene under er laget for å stoppe akkurat det.',
       items: [
         'Rolig betyr rolig: 2:35–2:40/500, 18–22 tak i minuttet og pulsen under 165. Pulsen skal flate ut etter oppvarmingen.',
         'Start rolig: de første 5 minuttene på 2:38–2:40. Passerer pulsen 163, slakk 3 sek på splitten med en gang – ikke vent til neste splitt.',
@@ -92,7 +92,6 @@ export const MY_PLAN = {
         'Bommer du på en økt, hopper du over den. Ikke ta den igjen dagen etter, og ikke doble neste.',
         'Unngå to roøkter på rad de første fire ukene.',
         'Torsdag fra uke 5: 30 min helt rolig, puls under 145, ca. 2:40–2:45. Den roligste økta i uka – ingen 20-sekundere. Den ryker først: kjenner du rygg, fingre eller ankler, eller er sliten etter onsdagen, dropper du den.',
-        'Daglig vane: 10 armhevinger hver morgen.',
       ],
     },
     {
